@@ -1,4 +1,4 @@
-part of keep_screen_on_platform_interface;
+part of '../keep_screen_on_platform_interface.dart';
 
 ///
 /// The KeepScreen class controls the automatic screen off.
