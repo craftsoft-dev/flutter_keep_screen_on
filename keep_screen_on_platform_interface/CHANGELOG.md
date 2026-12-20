@@ -1,3 +1,8 @@
+## 3.0.1
+
+- Changed `part of` to use a URI string instead of a library name. (Linter rule: `use_string_in_part_of_directives`)
+- Changed `package:flutter/material.dart` to `package:flutter/foundation.dart show visibleForTesting`.
+
 ## 3.0.0
 
 - **Breaking change**. Changed arguments for turnOn methods from positional parameters to named parameters.(Changed ```turnOn(false)``` to ```turnOn(on: false)```.)

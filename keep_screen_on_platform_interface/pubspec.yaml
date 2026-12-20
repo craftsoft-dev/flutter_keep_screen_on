@@ -1,6 +1,6 @@
 name: keep_screen_on_platform_interface
 description: This plugin disables automatic screen off and prevents the screen from turning off.
-version: 3.0.0
+version: 3.0.1
 homepage: https://github.com/craftsoft-dev/flutter_keep_screen_on
 
 environment:
@@ -10,9 +10,9 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  plugin_platform_interface: ^2.1.6
+  plugin_platform_interface: ^2.1.8
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
-  mockito: ^5.4.2
+  mockito: ^5.9.1
